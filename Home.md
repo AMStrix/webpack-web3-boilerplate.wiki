@@ -3,6 +3,7 @@ todo
 * drizzle/truffle/ethereum
 * prettify code
 * ts-lint
+* make configureStore smart enough to figure out init state & history, passing in from client/server is more confusing
 
 
 * ~~upgrade to babel 7 (@babel)~~
