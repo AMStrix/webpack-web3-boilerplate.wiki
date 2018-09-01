@@ -1,6 +1,12 @@
 todo
-* upgrade to babel 7 (@babel)
-* use @babel/preset-typescript 
+* loadable-components
+* drizzle/truffle/ethereum
+* prettify code
+* ts-lint
+
+
+* ~~upgrade to babel 7 (@babel)~~
+* use @babel/preset-typescript ???
 * react-router-redux (deprecated) -> connected-router (https://github.com/supasate/connected-react-router)
 
 notes
