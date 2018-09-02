@@ -1,8 +1,8 @@
 todo
-* loadable-components
+* ~~loadable-components~~
 * drizzle/truffle/ethereum
-* prettify code (prettier)
-* ts-lint
+* ~~prettify code (prettier)~~
+* ~~ts-lint~~
 * make configureStore smart enough to figure out init state & history, passing in from client/server is more confusing
 
 
